@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commit Composer — gallery</title>
+<meta name="description" content="Data sonification — every note is a real commit.">
+<link rel="stylesheet" href="composer.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="eyebrow">Commit Composer</p>
+  <h1>Data sonification — every note is a real commit.</h1>
+  <p class="lede">Each composition below is generated deterministically from a
+  repository&rsquo;s real commit history: rhythm from the gaps between commits,
+  pitch from the dominant language touched, loudness from diff size, and merge
+  commits as chords. Pick one and press play — the readout names the actual
+  commit behind every sounding note.</p>
+</header>
+
+<main>
+  <section aria-labelledby="gallery-heading">
+    <h2 id="gallery-heading">Compositions</h2>
+    <p id="gallery-status" class="status" role="status" aria-live="polite">Loading compositions…</p>
+
+    <!-- Immediate loading skeleton: rendered before any fetch resolves,
+         so the page is never blank. -->
+    <div id="loading-state" class="skeleton-grid" aria-hidden="true">
+      <div class="skeleton-card"><span class="skeleton-line wide"></span><span class="skeleton-line"></span><span class="skeleton-line short"></span></div>
+      <div class="skeleton-card"><span class="skeleton-line wide"></span><span class="skeleton-line"></span><span class="skeleton-line short"></span></div>
+      <div class="skeleton-card"><span class="skeleton-line wide"></span><span class="skeleton-line"></span><span class="skeleton-line short"></span></div>
+    </div>
+
+    <div id="empty-state" class="state-panel" hidden>
+      <h3>No compositions yet</h3>
+      <p>The gallery index loaded, but it lists no compositions. Generate one
+      with the CLI (<code>composer compose &lt;owner/repo&gt;</code>) and reload
+      this page.</p>
+    </div>
+
+    <div id="error-state" class="state-panel" hidden>
+      <h3>Couldn&rsquo;t load the gallery</h3>
+      <p id="error-detail">The composition index could not be fetched.</p>
+      <button type="button" id="retry-button">Retry loading</button>
+    </div>
+
+    <ul id="composition-list" class="card-grid" aria-label="Available compositions"></ul>
+  </section>
+
+  <section id="player" class="player" aria-labelledby="player-heading" hidden>
+    <h2 id="player-heading">Player</h2>
+    <p id="player-meta" class="player-meta"></p>
+
+    <div class="poster-wrap">
+      <img id="poster" alt="Generative poster: one circle per note, time across, pitch up, colour by language, merges ringed.">
+      <div id="playhead" class="playhead" aria-hidden="true" hidden></div>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="play-button" aria-label="Play selected composition">Play</button>
+      <button type="button" id="pause-button" aria-label="Pause playback" disabled>Pause</button>
+      <button type="button" id="stop-button" aria-label="Stop playback and return to the start" disabled>Stop</button>
+      <label class="seek-label" for="seek">Position
+        <input type="range" id="seek" min="0" max="1000" step="1" value="0"
+               aria-label="Seek within the composition">
+      </label>
+      <span id="time-readout" class="time-readout">0:00 / 0:00</span>
+    </div>
+
+    <p id="player-status" class="status" role="status" aria-live="polite">Status: ready.</p>
+
+    <div class="readout" aria-live="polite" aria-label="Commit behind the sounding note">
+      <h3>Now sounding</h3>
+      <p id="event-readout">Nothing playing yet. Press Play and the real commit
+      behind each note will be named here.</p>
+    </div>
+
+    <nav class="downloads" aria-label="Download this composition">
+      <h3>Downloads</h3>
+      <ul>
+        <li><a id="download-midi" href="#" download>MIDI (.mid)</a></li>
+        <li><a id="download-wav" href="#" download>WAV audio (.wav)</a></li>
+        <li><a id="download-poster" href="#" download>Poster SVG (.svg)</a></li>
+        <li><a id="download-json" href="#" download>Composition JSON (.json)</a></li>
+      </ul>
+    </nav>
+  </section>
+</main>
+
+<footer>
+  <p>Deterministic mapping: same commits in, same music out. No hand-tuned
+  compositions — every number on this page comes from the composition data.</p>
+</footer>
+
+<script src="composer.js"></script>
+</body>
+</html>
