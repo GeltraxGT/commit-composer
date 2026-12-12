@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""Commit Composer launcher: adds the repo root to sys.path, runs the CLI."""
+
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from composer.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
