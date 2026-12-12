@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "repo": "GeltraxGT/agent-arena",
+  "title": "agent-arena",
+  "generated_from": {
+    "commits": 15,
+    "limit": 200,
+    "truncated": false,
+    "first_commit": "2026-12-12T13:25:17Z",
+    "last_commit": "2026-12-12T13:36:04Z",
+    "merges": 5,
+    "languages": {
+      "Python": 7,
+      "Markdown": 3,
+      "CSS": 2,
+      "JSON": 2,
+      "Unknown": 1
+    }
+  },
+  "tempo_bpm": 96,
+  "total_beats": 11.0,
+  "events": [
+    {
+      "t_beats": 0.0,
+      "midi": [
+        79
+      ],
+      "velocity": 49,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "d4bdcce",
+        "message": "Initial commit",
+        "date": "2026-12-12T13:25:17Z"
+      }
+    },
+    {
+      "t_beats": 0.5,
+      "midi": [
+        79,
+        86
+      ],
+      "velocity": 82,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "30e2ebd",
+        "message": "scaffold: binding contract, CI, licence, README stub",
+        "date": "2026-12-12T13:25:33Z"
+      }
+    },
+    {
+      "t_beats": 1.0,
+      "midi": [
+        60
+      ],
+      "velocity": 61,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "9a944d1",
+        "message": "test: scaffold smoke test so CI is green before slices land",
+        "date": "2026-12-12T13:25:41Z"
+      }
+    },
+    {
+      "t_beats": 1.5,
+      "midi": [
+        79,
+        86,
+        91
+      ],
+      "velocity": 83,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Markdown",
+      "commit": {
+        "sha": "dc733bf",
+        "message": "Merge pull request #1 from GeltraxGT/scaffold",
+        "date": "2026-12-12T13:26:41Z"
+      }
+    },
+    {
+      "t_beats": 2.0,
+      "midi": [
+        64,
+        71
+      ],
+      "velocity": 92,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "JSON",
+      "commit": {
+        "sha": "16e90c2",
+        "message": "slice C: four task specs + arena CLI (match/leaderboard/serve)",
+        "date": "2026-12-12T13:28:50Z"
+      }
+    },
+    {
+      "t_beats": 2.5,
+      "midi": [
+        74
+      ],
+      "velocity": 102,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "CSS",
+      "commit": {
+        "sha": "9ab3bba",
+        "message": "feat(web): arena leaderboard and event-log replay UI",
+        "date": "2026-12-12T13:29:56Z"
+      }
+    },
+    {
+      "t_beats": 3.0,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 99,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "a0cbc5c",
+        "message": "feat(core): arena events, competitors, worker, judge, match referee",
+        "date": "2026-12-12T13:30:17Z"
+      }
+    },
+    {
+      "t_beats": 3.5,
+      "midi": [
+        60
+      ],
+      "velocity": 87,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "fdbc480",
+        "message": "test(core): events schema, judge formula pins, match flow, leaderboard",
+        "date": "2026-12-12T13:30:18Z"
+      }
+    },
+    {
+      "t_beats": 4.0,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 101,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "10a93b7",
+        "message": "Merge pull request #5 from GeltraxGT/slice-a-core",
+        "date": "2026-12-12T13:32:14Z"
+      }
+    },
+    {
+      "t_beats": 4.5,
+      "midi": [
+        74,
+        81,
+        86
+      ],
+      "velocity": 102,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "CSS",
+      "commit": {
+        "sha": "0b6e5c7",
+        "message": "Merge pull request #6 from GeltraxGT/slice-b-web",
+        "date": "2026-12-12T13:32:17Z"
+      }
+    },
+    {
+      "t_beats": 5.0,
+      "midi": [
+        64,
+        71,
+        76
+      ],
+      "velocity": 92,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "JSON",
+      "commit": {
+        "sha": "721cc34",
+        "message": "Merge pull request #7 from GeltraxGT/slice-c-specs-cli",
+        "date": "2026-12-12T13:32:20Z"
+      }
+    },
+    {
+      "t_beats": 5.5,
+      "midi": [
+        60
+      ],
+      "velocity": 76,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "bf9246e",
+        "message": "fix(integration): align csv/password templates with spec rules; CLI score column",
+        "date": "2026-12-12T13:32:59Z"
+      }
+    },
+    {
+      "t_beats": 6.0,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 97,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "815dec1",
+        "message": "integration: recorded matches, screenshots/GIF, full README, index paths fix",
+        "date": "2026-12-12T13:34:16Z"
+      }
+    },
+    {
+      "t_beats": 6.5,
+      "midi": [
+        60
+      ],
+      "velocity": 40,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Unknown",
+      "commit": {
+        "sha": "5537e3b",
+        "message": "fix: restore executable bit on bin/arena (dropped by API push replay)",
+        "date": "2026-12-12T13:35:06Z"
+      }
+    },
+    {
+      "t_beats": 7.0,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 97,
+      "dur_beats": 4.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "dae3aaa",
+        "message": "Merge pull request #8 from GeltraxGT/integration",
+        "date": "2026-12-12T13:36:04Z"
+      }
+    }
+  ]
+}

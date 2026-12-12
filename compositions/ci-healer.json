@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "repo": "GeltraxGT/ci-healer",
+  "title": "ci-healer",
+  "generated_from": {
+    "commits": 20,
+    "limit": 200,
+    "truncated": false,
+    "first_commit": "2026-12-12T06:55:48Z",
+    "last_commit": "2026-12-12T07:07:35Z",
+    "merges": 5,
+    "languages": {
+      "Python": 9,
+      "Markdown": 4,
+      "JSON": 2,
+      "Unknown": 2,
+      "CSS": 1,
+      "HTML": 1,
+      "YAML": 1
+    }
+  },
+  "tempo_bpm": 96,
+  "total_beats": 13.5,
+  "events": [
+    {
+      "t_beats": 0.0,
+      "midi": [
+        79
+      ],
+      "velocity": 65,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "7bc7dce",
+        "message": "chore: scaffold CI Healer (README stub)",
+        "date": "2026-12-12T06:55:48Z"
+      }
+    },
+    {
+      "t_beats": 0.5,
+      "midi": [
+        60
+      ],
+      "velocity": 64,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Unknown",
+      "commit": {
+        "sha": "ea48428",
+        "message": "chore: scaffold LICENSE",
+        "date": "2026-12-12T06:56:02Z"
+      }
+    },
+    {
+      "t_beats": 1.0,
+      "midi": [
+        60
+      ],
+      "velocity": 53,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Unknown",
+      "commit": {
+        "sha": "99955c8",
+        "message": "chore: scaffold .gitignore",
+        "date": "2026-12-12T06:56:03Z"
+      }
+    },
+    {
+      "t_beats": 1.5,
+      "midi": [
+        79
+      ],
+      "velocity": 75,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "418063f",
+        "message": "chore: scaffold SCHEMA.md",
+        "date": "2026-12-12T06:56:05Z"
+      }
+    },
+    {
+      "t_beats": 2.0,
+      "midi": [
+        72
+      ],
+      "velocity": 59,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "HTML",
+      "commit": {
+        "sha": "809184b",
+        "message": "chore: scaffold index.html",
+        "date": "2026-12-12T06:56:06Z"
+      }
+    },
+    {
+      "t_beats": 2.5,
+      "midi": [
+        67
+      ],
+      "velocity": 64,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "YAML",
+      "commit": {
+        "sha": "3405793",
+        "message": "chore: scaffold .github/workflows/ci.yml",
+        "date": "2026-12-12T06:56:08Z"
+      }
+    },
+    {
+      "t_beats": 3.0,
+      "midi": [
+        60
+      ],
+      "velocity": 91,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "e24b117",
+        "message": "feat(pr): PR body/refusal formatting and gh-based fix PR opener",
+        "date": "2026-12-12T06:59:55Z"
+      }
+    },
+    {
+      "t_beats": 3.5,
+      "midi": [
+        74
+      ],
+      "velocity": 90,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "CSS",
+      "commit": {
+        "sha": "7c10fe6",
+        "message": "feat(web): static dashboard rendering data/healer-log.json",
+        "date": "2026-12-12T06:59:55Z"
+      }
+    },
+    {
+      "t_beats": 4.0,
+      "midi": [
+        60
+      ],
+      "velocity": 92,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "c682e77",
+        "message": "feat(healer): rule-based diagnose + allowlisted fixes with safety rails",
+        "date": "2026-12-12T07:00:01Z"
+      }
+    },
+    {
+      "t_beats": 4.5,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 90,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "5e7b28c",
+        "message": "feat(healer): CLI watch/diagnose/heal with offline log-file modes + tests",
+        "date": "2026-12-12T07:00:01Z"
+      }
+    },
+    {
+      "t_beats": 5.0,
+      "midi": [
+        60
+      ],
+      "velocity": 84,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "431a5a6",
+        "message": "feat(watch): GitHub API transport and failed-run watcher",
+        "date": "2026-12-12T07:00:21Z"
+      }
+    },
+    {
+      "t_beats": 5.5,
+      "midi": [
+        60
+      ],
+      "velocity": 81,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "2eb7f20",
+        "message": "feat(parse): structured GitHub Actions log parser",
+        "date": "2026-12-12T07:00:21Z"
+      }
+    },
+    {
+      "t_beats": 6.0,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 89,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "afbda01",
+        "message": "test: watch/parse unit tests with realistic log fixtures",
+        "date": "2026-12-12T07:00:21Z"
+      }
+    },
+    {
+      "t_beats": 6.5,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 94,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "d2df738",
+        "message": "Merge pull request #4 from GeltraxGT/slice-a-watch-parse",
+        "date": "2026-12-12T07:03:29Z"
+      }
+    },
+    {
+      "t_beats": 7.0,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 96,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "1a263ec",
+        "message": "Merge pull request #5 from GeltraxGT/slice-b-diagnose-fix",
+        "date": "2026-12-12T07:03:32Z"
+      }
+    },
+    {
+      "t_beats": 7.5,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 96,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "bba7988",
+        "message": "Merge pull request #6 from GeltraxGT/slice-c-pr-dashboard",
+        "date": "2026-12-12T07:03:35Z"
+      }
+    },
+    {
+      "t_beats": 8.0,
+      "midi": [
+        64
+      ],
+      "velocity": 83,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "JSON",
+      "commit": {
+        "sha": "6e1aeb0",
+        "message": "docs: full README, real demo dashboard data, screenshots",
+        "date": "2026-12-12T07:05:24Z"
+      }
+    },
+    {
+      "t_beats": 8.5,
+      "midi": [
+        64,
+        71,
+        76
+      ],
+      "velocity": 83,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "JSON",
+      "commit": {
+        "sha": "3e427a4",
+        "message": "Merge pull request #7 from GeltraxGT/integration-readme-dashboard",
+        "date": "2026-12-12T07:05:56Z"
+      }
+    },
+    {
+      "t_beats": 9.0,
+      "midi": [
+        79
+      ],
+      "velocity": 57,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "ad70cad",
+        "message": "docs: dashboard Pages URL is live on GeltraxGT",
+        "date": "2026-12-12T07:06:57Z"
+      }
+    },
+    {
+      "t_beats": 9.5,
+      "midi": [
+        79,
+        86,
+        91
+      ],
+      "velocity": 57,
+      "dur_beats": 4.0,
+      "kind": "merge",
+      "language": "Markdown",
+      "commit": {
+        "sha": "e8fde94",
+        "message": "Merge pull request #8 from GeltraxGT/fix-readme-pages-note",
+        "date": "2026-12-12T07:07:35Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<title>GeltraxGT/agent-arena — commit composition</title>
+<rect x="0" y="0" width="1200" height="630" fill="#101418"/>
+<text x="70" y="72" font-family="sans-serif" font-size="44" font-weight="bold" fill="#e8eaed">GeltraxGT/agent-arena</text>
+<text x="70" y="108" font-family="sans-serif" font-size="20" fill="#9aa0a6">15 commits · 5 merges · 2026-12-12 → 2026-12-12</text>
+<line x1="70" y1="150.00" x2="1150" y2="150.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="240.00" x2="1150" y2="240.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="330.00" x2="1150" y2="330.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="420.00" x2="1150" y2="420.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="510.00" x2="1150" y2="510.00" stroke="#232a31" stroke-width="1"/>
+<circle cx="70.00" cy="297.69" r="4.41" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="119.09" cy="297.69" r="7.38" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="119.09" cy="233.08" r="7.38" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="168.18" cy="473.08" r="5.49" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="217.27" cy="297.69" r="7.47" fill="#6cb6ff" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="217.27" cy="233.08" r="7.47" fill="#6cb6ff" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="217.27" cy="186.92" r="7.47" fill="#6cb6ff" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="266.36" cy="436.15" r="8.28" fill="#cbcb41" fill-opacity="0.88"/>
+<circle cx="266.36" cy="371.54" r="8.28" fill="#cbcb41" fill-opacity="0.88"/>
+<circle cx="315.45" cy="343.85" r="9.18" fill="#a074c4" fill-opacity="0.88"/>
+<circle cx="364.55" cy="473.08" r="8.91" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="364.55" cy="408.46" r="8.91" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="413.64" cy="473.08" r="7.83" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="462.73" cy="473.08" r="9.09" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="462.73" cy="408.46" r="9.09" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="462.73" cy="362.31" r="9.09" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="511.82" cy="343.85" r="9.18" fill="#a074c4" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="511.82" cy="279.23" r="9.18" fill="#a074c4" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="511.82" cy="233.08" r="9.18" fill="#a074c4" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="560.91" cy="436.15" r="8.28" fill="#cbcb41" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="560.91" cy="371.54" r="8.28" fill="#cbcb41" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="560.91" cy="325.38" r="8.28" fill="#cbcb41" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="610.00" cy="473.08" r="6.84" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="659.09" cy="473.08" r="8.73" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="659.09" cy="408.46" r="8.73" fill="#4b8bbe" fill-opacity="0.88"/>
+<circle cx="708.18" cy="473.08" r="3.60" fill="#8a8f98" fill-opacity="0.88"/>
+<circle cx="757.27" cy="473.08" r="8.73" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="757.27" cy="408.46" r="8.73" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<circle cx="757.27" cy="362.31" r="8.73" fill="#4b8bbe" fill-opacity="0.88" stroke="#ffffff" stroke-width="3"/>
+<text x="70" y="536" font-family="sans-serif" font-size="14" fill="#9aa0a6">2026-12-12</text>
+<text x="1150" y="536" font-family="sans-serif" font-size="14" text-anchor="end" fill="#9aa0a6">2026-12-12</text>
+<rect x="70" y="560" width="14" height="14" rx="3" fill="#4b8bbe"/>
+<text x="90" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">Python (7)</text>
+<rect x="194" y="560" width="14" height="14" rx="3" fill="#6cb6ff"/>
+<text x="214" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">Markdown (3)</text>
+<rect x="334" y="560" width="14" height="14" rx="3" fill="#a074c4"/>
+<text x="354" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">CSS (2)</text>
+<rect x="434" y="560" width="14" height="14" rx="3" fill="#cbcb41"/>
+<text x="454" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">JSON (2)</text>
+<rect x="542" y="560" width="14" height="14" rx="3" fill="#8a8f98"/>
+<text x="562" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">Unknown (1)</text>
+<text x="1150" y="606" font-family="sans-serif" font-size="14" text-anchor="end" fill="#9aa0a6">Data sonification — every note is a real commit.</text>
+</svg>
