@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "repo": "GeltraxGT/agent-swarm-theatre",
+  "title": "agent-swarm-theatre",
+  "generated_from": {
+    "commits": 14,
+    "limit": 200,
+    "truncated": false,
+    "first_commit": "2026-12-12T08:29:07Z",
+    "last_commit": "2026-12-12T10:54:14Z",
+    "merges": 4,
+    "languages": {
+      "Python": 7,
+      "CSS": 2,
+      "JSON": 2,
+      "HTML": 1,
+      "Markdown": 1,
+      "Unknown": 1
+    }
+  },
+  "tempo_bpm": 96,
+  "total_beats": 11.25,
+  "events": [
+    {
+      "t_beats": 0.0,
+      "midi": [
+        79
+      ],
+      "velocity": 63,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "70f55c8",
+        "message": "Scaffold: contract, licence, CI, theatre package",
+        "date": "2026-12-12T08:29:07Z"
+      }
+    },
+    {
+      "t_beats": 0.5,
+      "midi": [
+        72,
+        79
+      ],
+      "velocity": 81,
+      "dur_beats": 1.25,
+      "kind": "commit",
+      "language": "HTML",
+      "commit": {
+        "sha": "674c5f9",
+        "message": "Scaffold: contract, licence, CI, theatre package",
+        "date": "2026-12-12T08:29:22Z"
+      }
+    },
+    {
+      "t_beats": 1.75,
+      "midi": [
+        64
+      ],
+      "velocity": 80,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "JSON",
+      "commit": {
+        "sha": "06f2019",
+        "message": "Slice C: add three build specs with acceptance tests",
+        "date": "2026-12-12T10:44:15Z"
+      }
+    },
+    {
+      "t_beats": 2.25,
+      "midi": [
+        60
+      ],
+      "velocity": 91,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "afbffe4",
+        "message": "Slice C: theatre CLI (run/serve), entry points, CLI tests",
+        "date": "2026-12-12T10:45:03Z"
+      }
+    },
+    {
+      "t_beats": 2.75,
+      "midi": [
+        74
+      ],
+      "velocity": 100,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "CSS",
+      "commit": {
+        "sha": "11df6da",
+        "message": "Slice B: theatre web UI — gallery, replay, live tail",
+        "date": "2026-12-12T10:46:14Z"
+      }
+    },
+    {
+      "t_beats": 3.25,
+      "midi": [
+        60
+      ],
+      "velocity": 96,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "0b5dfd0",
+        "message": "Slice A: event log, deterministic agents, worker entry point",
+        "date": "2026-12-12T10:47:56Z"
+      }
+    },
+    {
+      "t_beats": 3.75,
+      "midi": [
+        60
+      ],
+      "velocity": 95,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "46ea00e",
+        "message": "Slice A: orchestrator run loop, show recording, tests",
+        "date": "2026-12-12T10:47:56Z"
+      }
+    },
+    {
+      "t_beats": 4.25,
+      "midi": [
+        60
+      ],
+      "velocity": 40,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Unknown",
+      "commit": {
+        "sha": "73a34c4",
+        "message": "Slice C: restore executable bit on bin/theatre (API replay dropped mode)",
+        "date": "2026-12-12T10:50:17Z"
+      }
+    },
+    {
+      "t_beats": 4.75,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 101,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "4430a78",
+        "message": "Merge pull request #4 from GeltraxGT/slice-a-orchestrator",
+        "date": "2026-12-12T10:50:24Z"
+      }
+    },
+    {
+      "t_beats": 5.25,
+      "midi": [
+        74,
+        81,
+        86
+      ],
+      "velocity": 100,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "CSS",
+      "commit": {
+        "sha": "c7b9060",
+        "message": "Merge pull request #5 from GeltraxGT/slice-b-theatre-ui",
+        "date": "2026-12-12T10:50:27Z"
+      }
+    },
+    {
+      "t_beats": 5.75,
+      "midi": [
+        64,
+        71,
+        76
+      ],
+      "velocity": 93,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "JSON",
+      "commit": {
+        "sha": "9b4b124",
+        "message": "Merge pull request #6 from GeltraxGT/slice-c-specs-cli",
+        "date": "2026-12-12T10:50:51Z"
+      }
+    },
+    {
+      "t_beats": 6.25,
+      "midi": [
+        60
+      ],
+      "velocity": 67,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "42697a9",
+        "message": "Integration: orchestrator defaults out_dir to runs/<run-id> when None",
+        "date": "2026-12-12T10:52:44Z"
+      }
+    },
+    {
+      "t_beats": 6.75,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 94,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "4960f58",
+        "message": "Integration: recorded shows, screenshots/GIF, full README",
+        "date": "2026-12-12T10:52:44Z"
+      }
+    },
+    {
+      "t_beats": 7.25,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 94,
+      "dur_beats": 4.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "8854bbd",
+        "message": "Merge pull request #7 from GeltraxGT/integration-shows-readme",
+        "date": "2026-12-12T10:54:14Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "compositions": [
+    {
+      "id": "agent-arena",
+      "repo": "GeltraxGT/agent-arena",
+      "title": "agent-arena",
+      "commits": 15,
+      "merges": 5,
+      "total_beats": 11.0,
+      "tempo_bpm": 96,
+      "json": "agent-arena.json",
+      "midi": "agent-arena.mid",
+      "wav": "agent-arena.wav",
+      "poster": "agent-arena.svg"
+    },
+    {
+      "id": "agent-swarm-theatre",
+      "repo": "GeltraxGT/agent-swarm-theatre",
+      "title": "agent-swarm-theatre",
+      "commits": 14,
+      "merges": 4,
+      "total_beats": 11.25,
+      "tempo_bpm": 96,
+      "json": "agent-swarm-theatre.json",
+      "midi": "agent-swarm-theatre.mid",
+      "wav": "agent-swarm-theatre.wav",
+      "poster": "agent-swarm-theatre.svg"
+    },
+    {
+      "id": "ci-healer",
+      "repo": "GeltraxGT/ci-healer",
+      "title": "ci-healer",
+      "commits": 20,
+      "merges": 5,
+      "total_beats": 13.5,
+      "tempo_bpm": 96,
+      "json": "ci-healer.json",
+      "midi": "ci-healer.mid",
+      "wav": "ci-healer.wav",
+      "poster": "ci-healer.svg"
+    },
+    {
+      "id": "paper-to-playable",
+      "repo": "GeltraxGT/paper-to-playable",
+      "title": "paper-to-playable",
+      "commits": 10,
+      "merges": 4,
+      "total_beats": 8.75,
+      "tempo_bpm": 96,
+      "json": "paper-to-playable.json",
+      "midi": "paper-to-playable.mid",
+      "wav": "paper-to-playable.wav",
+      "poster": "paper-to-playable.svg"
+    },
+    {
+      "id": "uniminute-new",
+      "repo": "GeltraxGT/uniminute_New",
+      "title": "uniminute_New",
+      "commits": 6,
+      "merges": 0,
+      "total_beats": 6.0,
+      "tempo_bpm": 96,
+      "json": "uniminute-new.json",
+      "midi": "uniminute-new.mid",
+      "wav": "uniminute-new.wav",
+      "poster": "uniminute-new.svg"
+    }
+  ]
+}

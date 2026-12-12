@@ -64,6 +64,9 @@ button {
 button:hover:not(:disabled) { border-color: var(--accent); }
 button:disabled { opacity: 0.45; cursor: not-allowed; }
 
+/* Hidden state must win over grid/flex display rules. */
+[hidden] { display: none !important; }
+
 /* Loading skeleton (shown immediately, replaced when data arrives). */
 .skeleton-grid, .card-grid {
   display: grid;

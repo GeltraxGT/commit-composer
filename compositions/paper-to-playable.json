@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "repo": "GeltraxGT/paper-to-playable",
+  "title": "paper-to-playable",
+  "generated_from": {
+    "commits": 10,
+    "limit": 200,
+    "truncated": false,
+    "first_commit": "2026-12-12T07:22:42Z",
+    "last_commit": "2026-12-12T07:45:19Z",
+    "merges": 4,
+    "languages": {
+      "Python": 6,
+      "Markdown": 3,
+      "HTML": 1
+    }
+  },
+  "tempo_bpm": 96,
+  "total_beats": 8.75,
+  "events": [
+    {
+      "t_beats": 0.0,
+      "midi": [
+        79
+      ],
+      "velocity": 63,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "c2dd6ab",
+        "message": "scaffold: contract, licence, CI, package skeleton",
+        "date": "2026-12-12T07:22:42Z"
+      }
+    },
+    {
+      "t_beats": 0.5,
+      "midi": [
+        72,
+        79
+      ],
+      "velocity": 82,
+      "dur_beats": 0.75,
+      "kind": "commit",
+      "language": "HTML",
+      "commit": {
+        "sha": "519d025",
+        "message": "scaffold: contract, licence, CI, package skeleton",
+        "date": "2026-12-12T07:22:49Z"
+      }
+    },
+    {
+      "t_beats": 1.25,
+      "midi": [
+        60,
+        67
+      ],
+      "velocity": 97,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "7aa9b10",
+        "message": "Slice C: CLI with detection report, override, refusal exit codes + web gallery",
+        "date": "2026-12-12T07:38:43Z"
+      }
+    },
+    {
+      "t_beats": 1.75,
+      "midi": [
+        60
+      ],
+      "velocity": 98,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "0af9db1",
+        "message": "slice A: paper ingest (file + arXiv) and family classifier",
+        "date": "2026-12-12T07:39:13Z"
+      }
+    },
+    {
+      "t_beats": 2.25,
+      "midi": [
+        60
+      ],
+      "velocity": 101,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Python",
+      "commit": {
+        "sha": "f8dd455",
+        "message": "Slice B: catalogue of 10 families + demo template library",
+        "date": "2026-12-12T07:40:41Z"
+      }
+    },
+    {
+      "t_beats": 2.75,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 98,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "7363abc",
+        "message": "Merge pull request #4 from GeltraxGT/slice-a-ingest-classify",
+        "date": "2026-12-12T07:42:33Z"
+      }
+    },
+    {
+      "t_beats": 3.25,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 101,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "8332e09",
+        "message": "Merge pull request #5 from GeltraxGT/slice-b-templates",
+        "date": "2026-12-12T07:42:38Z"
+      }
+    },
+    {
+      "t_beats": 3.75,
+      "midi": [
+        60,
+        67,
+        72
+      ],
+      "velocity": 97,
+      "dur_beats": 1.0,
+      "kind": "merge",
+      "language": "Python",
+      "commit": {
+        "sha": "2fb3ed2",
+        "message": "Merge pull request #6 from GeltraxGT/slice-c-cli-gallery",
+        "date": "2026-12-12T07:42:44Z"
+      }
+    },
+    {
+      "t_beats": 4.25,
+      "midi": [
+        79,
+        86
+      ],
+      "velocity": 96,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "0f12a3f",
+        "message": "Integration: real-paper demos, gallery, full README",
+        "date": "2026-12-12T07:43:58Z"
+      }
+    },
+    {
+      "t_beats": 4.75,
+      "midi": [
+        79,
+        86,
+        91
+      ],
+      "velocity": 96,
+      "dur_beats": 4.0,
+      "kind": "merge",
+      "language": "Markdown",
+      "commit": {
+        "sha": "dae688c",
+        "message": "Merge pull request #7 from GeltraxGT/integration-demos-readme",
+        "date": "2026-12-12T07:45:19Z"
+      }
+    }
+  ]
+}

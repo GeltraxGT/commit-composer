@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<title>GeltraxGT/uniminute_New — commit composition</title>
+<rect x="0" y="0" width="1200" height="630" fill="#101418"/>
+<text x="70" y="72" font-family="sans-serif" font-size="44" font-weight="bold" fill="#e8eaed">GeltraxGT/uniminute_New</text>
+<text x="70" y="108" font-family="sans-serif" font-size="20" fill="#9aa0a6">6 commits · 0 merges · 2026-12-06 → 2026-12-06</text>
+<line x1="70" y1="150.00" x2="1150" y2="150.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="240.00" x2="1150" y2="240.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="330.00" x2="1150" y2="330.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="420.00" x2="1150" y2="420.00" stroke="#232a31" stroke-width="1"/>
+<line x1="70" y1="510.00" x2="1150" y2="510.00" stroke="#232a31" stroke-width="1"/>
+<circle cx="70.00" cy="282.00" r="6.39" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="160.00" cy="282.00" r="8.19" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="160.00" cy="198.00" r="8.19" fill="#6cb6ff" fill-opacity="0.88"/>
+<circle cx="295.00" cy="402.00" r="9.45" fill="#00b4ab" fill-opacity="0.88"/>
+<circle cx="295.00" cy="318.00" r="9.45" fill="#00b4ab" fill-opacity="0.88"/>
+<circle cx="475.00" cy="402.00" r="8.73" fill="#00b4ab" fill-opacity="0.88"/>
+<circle cx="475.00" cy="318.00" r="8.73" fill="#00b4ab" fill-opacity="0.88"/>
+<circle cx="610.00" cy="462.00" r="9.36" fill="#3178c6" fill-opacity="0.88"/>
+<circle cx="610.00" cy="378.00" r="9.36" fill="#3178c6" fill-opacity="0.88"/>
+<circle cx="790.00" cy="462.00" r="8.55" fill="#3178c6" fill-opacity="0.88"/>
+<circle cx="790.00" cy="378.00" r="8.55" fill="#3178c6" fill-opacity="0.88"/>
+<text x="70" y="536" font-family="sans-serif" font-size="14" fill="#9aa0a6">2026-12-06</text>
+<text x="1150" y="536" font-family="sans-serif" font-size="14" text-anchor="end" fill="#9aa0a6">2026-12-06</text>
+<rect x="70" y="560" width="14" height="14" rx="3" fill="#00b4ab"/>
+<text x="90" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">Dart (2)</text>
+<rect x="178" y="560" width="14" height="14" rx="3" fill="#6cb6ff"/>
+<text x="198" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">Markdown (2)</text>
+<rect x="318" y="560" width="14" height="14" rx="3" fill="#3178c6"/>
+<text x="338" y="572" font-family="sans-serif" font-size="14" fill="#e8eaed">TypeScript (2)</text>
+<text x="1150" y="606" font-family="sans-serif" font-size="14" text-anchor="end" fill="#9aa0a6">Data sonification — every note is a real commit.</text>
+</svg>

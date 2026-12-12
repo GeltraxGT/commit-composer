@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "repo": "GeltraxGT/uniminute_New",
+  "title": "uniminute_New",
+  "generated_from": {
+    "commits": 6,
+    "limit": 200,
+    "truncated": false,
+    "first_commit": "2026-12-06T14:06:50Z",
+    "last_commit": "2026-12-06T17:20:09Z",
+    "merges": 0,
+    "languages": {
+      "Dart": 2,
+      "Markdown": 2,
+      "TypeScript": 2
+    }
+  },
+  "tempo_bpm": 96,
+  "total_beats": 6.0,
+  "events": [
+    {
+      "t_beats": 0.0,
+      "midi": [
+        79
+      ],
+      "velocity": 71,
+      "dur_beats": 0.5,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "df452da",
+        "message": "Uniminute_new_App: workspace folders + spec + design tokens",
+        "date": "2026-12-06T14:06:50Z"
+      }
+    },
+    {
+      "t_beats": 0.5,
+      "midi": [
+        79,
+        86
+      ],
+      "velocity": 91,
+      "dur_beats": 0.75,
+      "kind": "commit",
+      "language": "Markdown",
+      "commit": {
+        "sha": "95f3bbf",
+        "message": "Uniminute_new_App: workspace folders + spec + design tokens",
+        "date": "2026-12-06T14:07:10Z"
+      }
+    },
+    {
+      "t_beats": 1.25,
+      "midi": [
+        69,
+        76
+      ],
+      "velocity": 105,
+      "dur_beats": 1.0,
+      "kind": "commit",
+      "language": "Dart",
+      "commit": {
+        "sha": "12498fb",
+        "message": "Uniminute home: Blinkit-inspired seasonal homepage (typing search, rotating deals, All/Christmas/Winter theme morph, snow + ornaments) — analyze clean, 6/6 tests, web build OK",
+        "date": "2026-12-06T14:22:59Z"
+      }
+    },
+    {
+      "t_beats": 2.25,
+      "midi": [
+        69,
+        76
+      ],
+      "velocity": 97,
+      "dur_beats": 0.75,
+      "kind": "commit",
+      "language": "Dart",
+      "commit": {
+        "sha": "d0c0bc5",
+        "message": "Home fixes + p5.brush travel-girl GIF in banner (analyze clean, 10/10 tests, web build OK)",
+        "date": "2026-12-06T15:42:05Z"
+      }
+    },
+    {
+      "t_beats": 3.0,
+      "midi": [
+        64,
+        71
+      ],
+      "velocity": 104,
+      "dur_beats": 1.0,
+      "kind": "commit",
+      "language": "TypeScript",
+      "commit": {
+        "sha": "5342359",
+        "message": "Add Rautia: React site + admin portal (story, meetings, gallery, MongoDB-shaped store, Cloudinary upload) — build OK, verified at 1440 + 390",
+        "date": "2026-12-06T16:02:55Z"
+      }
+    },
+    {
+      "t_beats": 4.0,
+      "midi": [
+        64,
+        71
+      ],
+      "velocity": 95,
+      "dur_beats": 2.0,
+      "kind": "commit",
+      "language": "TypeScript",
+      "commit": {
+        "sha": "2d8b3d4",
+        "message": "Rautia: Liquid Glass redesign + hide admin from public site + step-by-step add-meeting form (verified 25/25 in Playwright)",
+        "date": "2026-12-06T17:20:09Z"
+      }
+    }
+  ]
+}
