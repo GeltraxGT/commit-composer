@@ -1,0 +1,196 @@
+/* Commit Composer gallery — vanilla CSS, no external resources.
+   Palette matches the generated poster SVG (dark #101418). */
+
+:root {
+  --bg: #101418;
+  --surface: #171d23;
+  --surface-2: #1e262e;
+  --text: #e8eaed;
+  --muted: #9aa0a6;
+  --border: #2b353f;
+  --accent: #6cb6ff;
+  --accent-ink: #0b1520;
+  --error: #e57373;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 1080px;
+  padding: 2.5rem 1.25rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.55;
+}
+
+.site-header .eyebrow {
+  margin: 0 0 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 0.75rem; }
+h2 { margin: 2.25rem 0 0.75rem; font-size: 1.3rem; }
+h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.lede { color: var(--muted); max-width: 68ch; margin: 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+a { color: var(--accent); }
+
+.status { color: var(--muted); min-height: 1.55em; }
+
+/* Visible keyboard focus everywhere interactive. */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.55rem 1.1rem;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Loading skeleton (shown immediately, replaced when data arrives). */
+.skeleton-grid, .card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.skeleton-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem;
+  min-height: 9.5rem;
+}
+.skeleton-line {
+  display: block;
+  height: 0.9rem;
+  margin-bottom: 0.8rem;
+  border-radius: 4px;
+  background: var(--surface-2);
+  width: 70%;
+}
+.skeleton-line.wide { width: 90%; height: 1.2rem; }
+.skeleton-line.short { width: 45%; }
+
+/* Designed empty / error states. */
+.state-panel {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+.state-panel p { color: var(--muted); }
+#error-state { border-color: var(--error); }
+#error-state h3 { color: var(--error); }
+
+/* Composition cards. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.card.selected { border-color: var(--accent); }
+.card h3 { margin: 0; word-break: break-word; }
+.card .repo { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9rem; }
+.card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.15rem 0.9rem;
+  margin: 0.25rem 0;
+  font-size: 0.92rem;
+}
+.card dt { color: var(--muted); }
+.card dd { margin: 0; font-variant-numeric: tabular-nums; }
+.card .selected-label { font-weight: 600; color: var(--accent); }
+.card button { margin-top: auto; align-self: flex-start; }
+
+/* Player. */
+.player { margin-top: 1rem; }
+.player-meta { color: var(--muted); font-variant-numeric: tabular-nums; }
+.poster-wrap {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg);
+}
+.poster-wrap img { display: block; width: 100%; height: auto; }
+.playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 0 1px rgba(16, 20, 24, 0.6);
+  pointer-events: none;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1rem 0 0.25rem;
+}
+#play-button { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.seek-label { display: flex; align-items: center; gap: 0.5rem; flex: 1 1 220px; color: var(--muted); }
+.seek-label input { flex: 1; accent-color: var(--accent); }
+.time-readout { font-variant-numeric: tabular-nums; color: var(--muted); }
+
+.readout {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  margin: 1rem 0;
+}
+.readout p { margin: 0; }
+.readout .sha { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.readout .kind { font-weight: 600; }
+
+.downloads ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 0; list-style: none; }
+
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.92rem; }
+
+/* Decorative motion only when the user has not asked to reduce it.
+   The playhead itself is functional (it tracks playback position) and is
+   positioned directly, without transition, in both modes. */
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton-line { animation: skeleton-pulse 1.4s ease-in-out infinite alternate; }
+  @keyframes skeleton-pulse {
+    from { opacity: 0.55; }
+    to { opacity: 1; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
